@@ -1,0 +1,19 @@
+{
+  "name": "@brad-jones/cdkts-provider-local",
+  "version": "0.0.1",
+  "license": "MIT",
+  "publish": {
+    "include": [
+      "lib/**/*.ts",
+      "README.md"
+    ]
+  },
+  "exports": {
+    ".": "./lib/mod.ts"
+  },
+  "imports": {
+    "@brad-jones/cdkts": "jsr:@brad-jones/cdkts@^0.2.0",
+    "@brad-jones/terraform-provider-denobridge": "jsr:@brad-jones/terraform-provider-denobridge@^0.2.6",
+    "@zod/zod": "jsr:@zod/zod@^4.3.6"
+  }
+}
